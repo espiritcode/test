@@ -1,0 +1,65 @@
+dquotegithub 설치 터미널 입력
+
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+source ~/.zprofile
+
+brew --version
+
+brew install git
+
+git --version
+
+node 설치
+
+brew install node@24
+
+node -v
+버전확인
+
+초기화
+git config --global --unset-all user.email
+git config --global --unset-all user.name
+
+붙여넣기 Shift + Ins
+
+
+github 이메일 설정
+
+git config --global user.email “chospirit@gmail.com”
+git config --global user.name “espiritcamp”
+
+:wq 저장후 종료
+:q 종료
+
+전체 순서
+   git init
+   git add .
+   git status
+   git commit -m "메세지"
+   git log --pretty=oneline
+git log --oneline
+   git checkout [커밋아이디, 브랜치명]
+   git branch [브랜치명]
+   git branch -D [브랜치명] : 브랜치 삭제
+   git merge [브랜치명]
+   git remote add [원격 저장소 이름] [서버의 경로]
+   git remote -v
+   git remote remove [원격 저장소 이름]
+   git push [원격 저장소 이름] [원격 저장소의 브랜치]
+
+깃 커밋 규칙
+   - *feat: 새로운 기능 추가
+   - *fix: 버그 수정
+   - docs: 문서 수정 (README 등)
+   - style: 코드 포맷 변경 (세미콜론, 공백 등)
+   - *refactor: 리팩토링 (기능 변화 없음)
+   - test: 테스트 코드 추가/수정
+   - chore: 빌드, 설정, 패키지, 기타 작업
+   - perf: 성능 개선
+   - ci: CI 설정 수정
+   - build: 빌드 시스템 수정
+   - *revert: 커밋 되돌리기
